@@ -27,8 +27,8 @@ I am focused on learning Python and building practical software. I enjoy turning
 
 ## Portfolio
 
-- [Python practice](https://github.com/kamronbek1smatullayevich-byte/project01) — programming exercises and experiments.
-- [All repositories](https://github.com/kamronbek1smatullayevich-byte?tab=repositories) — explore my learning projects and independent portfolio work.
+- [Python practice](https://github.com/ismatullayev-dev/project01) — programming exercises and experiments.
+- [All repositories](https://github.com/ismatullayev-dev?tab=repositories) — explore my learning projects and independent portfolio work.
 
 New portfolio projects will be added as they are built and tested.
 
