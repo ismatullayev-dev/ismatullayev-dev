@@ -1,16 +1,41 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kamronbek1smatullayevich-byte/kamronbek1smatullayevich-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ismatullayev Kamronbek
 
-Here are some ideas to get you started:
+### Building ideas into software
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Python · Backend development · Automation**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=white)
+
+</div>
+
+---
+
+## About me
+
+I am focused on learning Python and building practical software. I enjoy turning ideas into useful tools, exploring backend development, and automating repetitive tasks.
+
+## Development focus
+
+| Area | Technologies and topics |
+| --- | --- |
+| Programming | Python, object-oriented programming |
+| Backend | Django, FastAPI, REST APIs |
+| Data | SQL, PostgreSQL, SQLite |
+| Engineering | Git, Linux, testing, documentation |
+
+## Portfolio
+
+- [Python practice](https://github.com/kamronbek1smatullayevich-byte/project01) — programming exercises and experiments.
+- [All repositories](https://github.com/kamronbek1smatullayevich-byte?tab=repositories) — explore my learning projects and independent portfolio work.
+
+New portfolio projects will be added as they are built and tested.
+
+---
+
+<div align="center">
+
+**Learn. Build. Improve.**
+
+</div>
