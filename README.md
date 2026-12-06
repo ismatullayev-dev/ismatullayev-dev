@@ -1,16 +1,16 @@
 <div align="center">
 
-![Dasturchi banneri](./banner.svg)
+![Developer banner](./banner.svg)
 
-**Python · Telegram botlar · Dasturlash**
+**Python · Backend development · Automation**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 </div>
 
-## Men haqimda
+## About me
 
-Men Ismatullayev Kamronbek. Python dasturlash tilini o‘rganaman, o‘yinlar va Telegram botlar yaratish bilan shug‘ullanaman. Amaliy loyihalar orqali bilimlarimni rivojlantiryapman.
+I am focused on learning Python and building practical software, exploring backend development and automating repetitive tasks.
 
 ## Mening loyiha g‘oyalarim
 
