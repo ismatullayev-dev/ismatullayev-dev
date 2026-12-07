@@ -12,6 +12,10 @@
 
 I am focused on learning Python and building practical software, exploring backend development and automating repetitive tasks.
 
+## Founder of [EduMore.uz](https://edumore.uz)
+
+O‘quv markazlarini boshqarish va ta’lim jarayonlarini avtomatlashtirish platformasi.
+
 ## Mening loyiha g‘oyalarim
 
 Quyidagi loyihalar avvalgi g‘oyalarim asosida qayta tiklangan va kengaytirilgan.
